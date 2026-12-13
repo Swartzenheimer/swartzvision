@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "0.9.9",
+ "versionCode": 11,
+ "versionName": "0.9.10",
  "apk": "swartzvision.apk",
- "sha256": "520d00d2e2eb29bc461cd4797c93b9e9e6882b2f755f1cfcf377ad017b6fb5a9",
- "notes": "Guide for more channels, search for channels and shows, new channels show up right after an update"
+ "sha256": "4912629f9bea1de56afe38b30ccf95d47afc2f3f8699bf6d6ef705cd6cad171b",
+ "notes": "New intro with the Swartzvision logo and shooting star (Settings, General to turn it off or mute it)"
 }
