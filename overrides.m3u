@@ -1,0 +1,25 @@
+#EXTM3U
+# Swartzvision channel overrides. Loaded BEFORE iptv-org's playlist: an entry with the
+# byte-identical iptv-org channel name replaces that channel's stream (first match by
+# name wins), keeping its tvg-id, group and guide. Hosted next to version.json so a
+# stuttering channel can be fixed without an app update; the app also carries this copy.
+#
+# TNT East: iptv-org's stream comes from an overseas restreamer that delivers slower
+# than real time with a 24 s window (stutter). Warner's own CDN, the one iptv-org already
+# uses for TNT West: 720p30 H.264 + AAC, 10 min window. Shows a "Commercial break in
+# progress" card during ad breaks.
+#EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="General",TNT (United States) (720p) [Geo-blocked]
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+#
+# 2026-12-13 Discovery Turbo: iptv-org's entry plays an overseas restreamer (and is
+# actually ESPNews) at 1.0-2.6x real time with a 20 s window. Warner Bros. Discovery's
+# own free (Vizio WatchFree) feed: 1080p/720p H.264 + AAC, 60 s window, ~45x real time;
+# picture checked (Discovery Turbo bug, car programme).
+#EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png" group-title="Auto",Discovery Turbo (United States) (720p)
+https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
+#
+# 2026-12-13 Nicktoons: iptv-org's entry is an overseas restreamer at 0.9-3x real time.
+# Pluto TV's own Nicktoons channel (Pluto Canada, plays in the US; iptv-org lists it as
+# Nicktoons CA): 720p H.264 + AAC, 25 s window, ~43x real time; picture checked.
+#EXTINF:-1 tvg-id="Nicktoons.us@East" tvg-logo="https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png" group-title="Kids",Nicktoons (United States) (720p)
+https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
