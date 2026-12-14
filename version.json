@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "0.9.11",
+ "versionCode": 13,
+ "versionName": "0.9.12",
  "apk": "swartzvision.apk",
- "sha256": "f43fd135a05143ee4402e802c28776755e9a589eef870b0eec1a891b22aad370",
+ "sha256": "df621ff252c096cdbc311e5ad6e570ad4e97b955f698d34f40b63f53eaa6c4ff",
  "notes": "Small cleanup"
 }
