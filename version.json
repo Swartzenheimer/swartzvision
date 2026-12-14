@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "0.9.10",
+ "versionCode": 12,
+ "versionName": "0.9.11",
  "apk": "swartzvision.apk",
- "sha256": "4912629f9bea1de56afe38b30ccf95d47afc2f3f8699bf6d6ef705cd6cad171b",
- "notes": "New intro with the Swartzvision logo and shooting star (Settings, General to turn it off or mute it)"
+ "sha256": "f43fd135a05143ee4402e802c28776755e9a589eef870b0eec1a891b22aad370",
+ "notes": "Small cleanup"
 }
