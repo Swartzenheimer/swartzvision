@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "0.9.12",
+ "versionCode": 14,
+ "versionName": "0.9.13",
  "apk": "swartzvision.apk",
- "sha256": "df621ff252c096cdbc311e5ad6e570ad4e97b955f698d34f40b63f53eaa6c4ff",
- "notes": "Small cleanup"
+ "sha256": "19b834265d530c39d4574c777aad6e7bcceff114c3ab54b137b9de6aaa46ca20",
+ "notes": "Smooth Play: fixes channels that keep pausing by itself"
 }
